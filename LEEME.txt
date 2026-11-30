@@ -1,5 +1,8 @@
-LUMO QUEST 3.0 BETA — Beyond the Eclipse
-
-Abre index.html en un navegador compatible. No se necesita internet ni servidor. No reemplaces todavía la versión pública de GitHub. El archivo HTML no instala Service Worker. La beta usa una clave de guardado separada; si la abres en el mismo origen puede copiar el progreso anterior, pero un archivo local normalmente inicia una partida nueva. Los 7 reinos están disponibles para pruebas.
-
-Prueba gráficos bajo, medio y alto; audio suave y completo; controles en ambas orientaciones. Pulso Estelar, mapa navegable, mandos y nuevos niveles se reservan para una beta posterior.
+LUMO QUEST 3.1 BETA — RESONANCIA ESTELAR
+Prueba privada antes de sustituir la versión pública. index.html es autocontenido.
+Pulso: V o botón PULSO (dos toques). Fuego: C o FUEGO, independiente de DASH (X).
+Salto Z; Cargar flecha abajo o botón CARGAR con insignia equipada. Mantén salto para planear.
+Gamepad estándar: D-pad/stick, A salto, X/RB dash, B fuego, Y/LB pulso, abajo carga, Start pausa.
+Cristales: activa el evento de hasta 20 segundos, busca la semilla que aparece desde el segundo 11 en la siguiente sección. Si falla, vuelve al cristal. Primera semilla de cada reino: 50 monedas y escudo.
+Guardado beta separado con lectura inicial del progreso v3.0 cuando se ejecuta en el mismo origen web. No instala Service Worker. Los navegadores pueden limitar almacenamiento local en archivos abiertos directamente.
+Pruebas de lógica realizadas; pendiente prueba integral en teléfono, audio, mando físico, estabilidad de FPS.
