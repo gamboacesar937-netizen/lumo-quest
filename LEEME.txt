@@ -1,0 +1,5 @@
+LUMO QUEST 3.0 BETA — Beyond the Eclipse
+
+Abre index.html en un navegador compatible. No se necesita internet ni servidor. No reemplaces todavía la versión pública de GitHub. El archivo HTML no instala Service Worker. La beta usa una clave de guardado separada; si la abres en el mismo origen puede copiar el progreso anterior, pero un archivo local normalmente inicia una partida nueva. Los 7 reinos están disponibles para pruebas.
+
+Prueba gráficos bajo, medio y alto; audio suave y completo; controles en ambas orientaciones. Pulso Estelar, mapa navegable, mandos y nuevos niveles se reservan para una beta posterior.
