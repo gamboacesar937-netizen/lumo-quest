@@ -1,5 +1,5 @@
-LUMO QUEST 4.1 / BLACKSITE
-Actualización visual sobre 4.0.
-Sube los 6 archivos a la raíz del repositorio y conserva la rama de publicación. Como mínimo reemplaza index.html, sw.js y manifest.webmanifest.
-Reabre la PWA; si sigue mostrando 04.00, cierra todas las ventanas y abre de nuevo.
-Nuevos detalles procedurales, vehículos con colisiones, caseta accesible, armas y cabezas mejoradas, pasos. Motor WebGPU/WebGL existente. Requiere conexión inicial para Three.js. No probado en un teléfono.
+LUMO QUEST 5.0 REQUIEM
+Sube los seis archivos en la raíz del repositorio GitHub Pages, reemplazando la versión anterior (respalda primero).
+Tres sectores desbloqueables por extracción, tres armas, botiquines, enemigos rápidos y a distancia, linterna, tres dificultades.
+Controles móviles: joystick, arrastrar para mirar, FUEGO, MIRA, RECARGA, CORRER, ARMA, CURAR, LUZ. PC: WASD, ratón, R, Shift, Q, H, L.
+El motor requiere conexión en el primer arranque. Modelos procedurales; rendimiento pendiente de prueba en el teléfono.
