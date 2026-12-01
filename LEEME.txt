@@ -1,8 +1,7 @@
-LUMO QUEST 3.1 BETA — RESONANCIA ESTELAR
-Prueba privada antes de sustituir la versión pública. index.html es autocontenido.
-Pulso: V o botón PULSO (dos toques). Fuego: C o FUEGO, independiente de DASH (X).
-Salto Z; Cargar flecha abajo o botón CARGAR con insignia equipada. Mantén salto para planear.
-Gamepad estándar: D-pad/stick, A salto, X/RB dash, B fuego, Y/LB pulso, abajo carga, Start pausa.
-Cristales: activa el evento de hasta 20 segundos, busca la semilla que aparece desde el segundo 11 en la siguiente sección. Si falla, vuelve al cristal. Primera semilla de cada reino: 50 monedas y escudo.
-Guardado beta separado con lectura inicial del progreso v3.0 cuando se ejecuta en el mismo origen web. No instala Service Worker. Los navegadores pueden limitar almacenamiento local en archivos abiertos directamente.
-Pruebas de lógica realizadas; pendiente prueba integral en teléfono, audio, mando físico, estabilidad de FPS.
+LUMO QUEST 3.2 BETA — SANGRE DEL ECLIPSE
+HTML autónomo. No requiere bibliotecas ni internet después de obtener el HTML.
+Prueba: sube index.html con el nombre beta32.html al repositorio existente para conservar la versión pública 3.1. Abre /lumo-quest/beta32.html. El enlace es público si el repositorio es público; no es un acceso privado.
+Controles: izquierda/derecha, SALTO, DASH y ATAQUE (C) independiente. Mantén ATAQUE para encadenar hasta tres golpes. Tercer corte rompe la defensa frontal. Con poder solar también lanza proyectiles. PULSO (V) con insignia correspondiente; CARGAR (abajo) si está equipada. Gamepad estándar: A salto, B ataque, X/RB dash, Y/LB pulso. Start pausa.
+Ajustes: calidad baja (480x270), media (720x405) y alta (960x540), música, sangre, impactos y FPS. Mundo de fantasía oscura con sangre estilizada opcional, no geometría 3D real.
+Guardado beta nuevo, con lectura inicial del guardado 3.1 si se ejecuta en el mismo origen web. La partida 3.1 no se sobrescribe. No registra un Service Worker nuevo. No se ha verificado la persistencia en el dispositivo real.
+Pruebas: sintaxis JS y carga de siete reinos, inicio y fin forzado de eventos, ataque a enemigo y renderizado horizontal/vertical en Chromium. Pendiente prueba integral, audio real, control Bluetooth real y rendimiento estable en móvil.
