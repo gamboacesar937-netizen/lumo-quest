@@ -1,10 +1,5 @@
-LUMO QUEST 4.0 — BLACKSITE
-Prototipo jugable independiente.
-
-GitHub Pages: guarda una copia de la versión anterior. Sube index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png a la raíz del repositorio. Si tu workflow publica otra carpeta, coloca los archivos en esa carpeta. No borres .github/workflows. Si deseas mantener el original, usa un repositorio nuevo. Abre la URL HTTPS de Pages y pulsa INICIAR OPERACIÓN. Gira el teléfono horizontalmente. Chrome puede ofrecer Instalar aplicación.
-
-Requiere Internet en el primer arranque para descargar Three.js r180 de jsDelivr. El service worker intenta almacenar los módulos descargados para visitas posteriores; el funcionamiento sin conexión depende de que se hayan cacheado correctamente. Si WebGPU falla, el motor intenta WebGL 2; también puedes seleccionarlo antes de iniciar. Calidad adaptativa por defecto. No se ha validado el rendimiento en el teléfono real.
-
-Móvil: joystick, arrastre de la zona derecha, fuego, mira, recarga y correr. PC: WASD, ratón, clic izquierdo, derecho para mira, R, Shift, Esc; espacio dispara. Pulsa el área del juego para capturar el ratón si es necesario. Elimina todos los enemigos, recoge el núcleo verde, repite tres veces y vuelve al círculo amarillo de extracción.
-
-Los modelos y texturas son procedurales, no fotorealistas ni de origen comercial. Se guarda únicamente el récord local. No incluye multijugador, físicas de cuerpos ni mapas adicionales. El modo adaptativo modifica la resolución interna, no garantiza un mínimo de FPS.
+LUMO QUEST 4.1 / BLACKSITE
+Actualización visual sobre 4.0.
+Sube los 6 archivos a la raíz del repositorio y conserva la rama de publicación. Como mínimo reemplaza index.html, sw.js y manifest.webmanifest.
+Reabre la PWA; si sigue mostrando 04.00, cierra todas las ventanas y abre de nuevo.
+Nuevos detalles procedurales, vehículos con colisiones, caseta accesible, armas y cabezas mejoradas, pasos. Motor WebGPU/WebGL existente. Requiere conexión inicial para Three.js. No probado en un teléfono.
