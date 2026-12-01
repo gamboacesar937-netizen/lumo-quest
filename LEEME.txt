@@ -1,5 +1,5 @@
-LUMO QUEST 5.0 REQUIEM
-Sube los seis archivos en la raíz del repositorio GitHub Pages, reemplazando la versión anterior (respalda primero).
-Tres sectores desbloqueables por extracción, tres armas, botiquines, enemigos rápidos y a distancia, linterna, tres dificultades.
-Controles móviles: joystick, arrastrar para mirar, FUEGO, MIRA, RECARGA, CORRER, ARMA, CURAR, LUZ. PC: WASD, ratón, R, Shift, Q, H, L.
-El motor requiere conexión en el primer arranque. Modelos procedurales; rendimiento pendiente de prueba en el teléfono.
+LUMO QUEST 6.0 — OUTBREAK
+Instalación: respalda tu versión anterior y sube los seis archivos a la raíz del repositorio GitHub Pages, reemplazando los anteriores. El motor Three.js 0.180 requiere conexión la primera vez. Abre la URL y comprueba que el menú diga 06.00. Si aparece la versión anterior, recarga y vuelve a abrir.
+Novedades: cuatro armas, geometría original articulada, texturas generadas con relieve, granadas, barriles explosivos, dos interiores adicionales en BLACKSITE, experiencia, mejoras de equipo y guardado local al recoger cada núcleo.
+Móvil: joystick, arrastrar para mirar, FUEGO, MIRA, RECARGA, CORRER, ARMA, CURAR, LUZ y GRAN. PC: WASD, ratón, R, Shift, Q, H, L, G, Escape. Recoge núcleos y suministros acercándote. Las mejoras se desbloquean a 400 XP. Al perder, vuelve al menú y elige reanudar punto de control si ya recuperaste un núcleo. Reanudar empieza la oleada siguiente con tu equipo guardado; no conserva posiciones de enemigos ni objetos destruidos.
+Calidad adaptativa recomendada. WebGPU/auto permite recurrir a WebGL 2. El contador refleja la escala de renderizado actual. Los modelos y texturas son procedurales, no fotorrealistas ni GLB importados. Sombras de linterna en calidad alta. No se ha medido el rendimiento real en teléfono.
